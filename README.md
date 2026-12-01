@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey, I'm Jeneesh 👋
 
-<!--
-**jeneeshwellesley/jeneeshwellesley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer interested in building products that solve real-world problems.
 
-Here are some ideas to get you started:
+I enjoy understanding how businesses work, exploring new technologies, and turning ideas into useful software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently working on
+- Building an AI-assisted marketing platform for small businesses.
+- Improving my backend engineering skills with Java and Spring Boot.
+- Practising Data Structures and Algorithms.
+
+### Tech Stack
+- **Languages:** Java, SQL, JavaScript
+- **Backend:** Spring Boot, REST APIs
+- **Database:** MySQL
+- **Tools:** Git, GitHub, Postman
+- **Frontend:** React
+
+### Beyond Coding
+Vice Chairperson at Patrician College of Arts and Science. I enjoy collaborating with people, taking ownership, and learning from challenging problems.
+
+### Connect with me
+- LinkedIn: www.linkedin.com/in/jeneesh-wellesley-31566331b
+- LeetCode: https://leetcode.com/u/JeneeshWellesley/
