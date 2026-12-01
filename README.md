@@ -1,4 +1,4 @@
-# Hey, I'm Jeneesh 👋
+# Hey, I'm Jeneesh Wellesley 👋
 
 I'm a software developer interested in building products that solve real-world problems.
 
